@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar socio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="a-redireccionar">Inicio</a>
+        <a href="socios.html" class="a-redireccionar">Ver socios</a>
+        <a href="formulario.html" class="a-redireccionar">Agregar Socio</a>
+    </nav>
+    <div class="container">
+        <h1>Agregar</h1>
+        <hr>
+        <form class="formulario">
+            <h2>Formulario</h2>
+            <label for="inputCuenta">Nro. de cuenta</label>
+            <span class="span-notification">Entrada inválida</span>
+            <input id="inputCuenta">
+
+            <label for="selectTipo">Tipo de cuenta</label>
+            <span class="span-notification">Selecciona un tipo</span>
+            <select id="selectTipo">
+                <option value="" selected disabled>-Seleccionar-</option>
+                <option value="ahorro_programado">Ahorro programado</option>
+                <option value="ahorro_a_la_vista">Ahorro a la vista</option>
+                <option value="prestamo">Préstamo</option>
+                <option value="tarjeta_de_credito">Tarjeta de crédito</option>
+            </select>
+
+            <label for="inputNroSocio">Nro. de Socio</label>
+            <span class="span-notification">Entrada inválida</span>
+            <input id="inputNroSocio">
+
+            <label for="inputNombreSocio">Nombre del Socio</label>
+            <span class="span-notification">Entrada inválida</span>
+            <input id="inputNombreSocio">
+
+            <label for="inputSaldo">Saldo de cuenta</label>
+            <span class="span-notification">Entrada inválida</span>
+            <input id="inputSaldo">
+            <button class="btnAgregar">Agregar Socio</button>
+        </form>
+        <div class="notificacion">
+            <h1 class="h1-notificacion">Nuevo socio añadido!</h1>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
